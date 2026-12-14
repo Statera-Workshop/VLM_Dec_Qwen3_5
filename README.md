@@ -1,4 +1,4 @@
-# VLM_Decoder_Qwen3_5
+# VLM_Dec_Qwen3_5
 
 **Qwen3.5 0.8B / 2B fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
